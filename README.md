@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Healthcare Insights Dashboard using Power BI
 
 ## Executive Summary
@@ -92,3 +93,7 @@ This dataset provides key insights into patient care, hospital operations, and f
 ![Hospital Insights Dashboard](dashboard.png)
 
 Theme credit to www.datapears.com!
+=======
+# Healthcare-Analytics-Dashboard
+Interactive Healthcare Power BI Dashboard for hospital performance and patient analytics
+>>>>>>> b17e993c7fcfc7ab1a57403f28c4b62ae8cb820f
